@@ -1,65 +1,172 @@
-import Image from "next/image";
+import Navbar from "@/components/navbar";
+import { FaGithub, FaInstagram } from "react-icons/fa";
+import { MdEmail } from "react-icons/md";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
+    <main className="relative text-blue-800 min-h-screen overflow-x-hidden scroll-smooth">
+
+
+      <div className="fixed inset-0 -z-10">
+        <img
+          src="/asset/bg.jpg"
+          alt="background"
+          className="w-full h-full object-cover opacity-50"
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+      </div>
+
+      <Navbar />
+
+      <section className="min-h-screen flex items-center justify-center px-8 pt-24">
+
+        <div className="max-w-6xl w-full grid md:grid-cols-2 gap-12 items-center">
+
+          <div className="flex justify-center">
+            <img
+              src="/asset/profil.png"
+              alt="Profile"
+              className="w-72 h-72 object-cover rounded-full  shadow-2xl"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </div>
+
+          <div>
+            <p className="text-gray-800 text-lg mb-2">
+              Hello Everyone 👋
+            </p>
+
+            <h1 className="text-5xl md:text-7xl font-bold leading-tight">
+              I’m Zhehan Safi Wirasena!
+            </h1>
+
+            <h2 className="text-2xl text-gray-600 mt-4">
+              Student & Creative Enthusiast
+            </h2>
+
+            <p className="text-blue-800 mt-6 max-w-xl leading-relaxed">
+              Saya siswa SMK Telkom Malang yang tertarik
+              pada web development, editing video,
+              fotografi, dan desain kreatif.
+            </p>
+
+            <div className="flex gap-4 mt-8">
+              <button className="bg-blue-800 text-white px-6 py-3 rounded-full font-semibold hover:scale-105 transition">
+                Contact Me
+              </button>
+
+              <button className="border border-gray-300 text-blue-800 px-6 py-3 rounded-full hover:bg-gray-600 hover:text-white hover:scale-105 transition">
+                About Me
+              </button>
+            </div>
+          </div>
+
         </div>
-      </main>
-    </div>
+
+      </section>
+
+      <section
+        id="about"
+        className="max-w-5xl mx-auto px-8 pb-32 "
+      >
+
+        <div className="bg-white/55 border border-white/10 rounded-3xl p-10 backdrop-blur-md shadow-md transition hover:scale-110">
+
+          <h2 className=" text-blue-800 text-4xl font-bold mb-6 text-center">
+            About Me
+          </h2>
+
+          <p className="text-gray-700 leading-relaxed text-lg text-center">
+            Saya adalah siswa SMK Telkom Malang yang memiliki
+            minat di bidang teknologi kreatif seperti web development,
+            editing video, fotografi, dan desain visual.
+            Saya suka mempelajari hal baru dan membuat
+            project yang kreatif serta modern.
+          </p>
+
+        </div>
+
+      </section>
+
+      <section
+        id="skills"
+        className="max-w-6xl mx-auto px-8 pb-32"
+      >
+        <h2 className="text-4xl font-bold text-center mb-16">
+          My Skills
+        </h2>
+
+        <div className="grid md:grid-cols-3 gap-8">
+
+          <div className=" shadow-yellow-600 shadow-md  bg-yellow-500 rounded-3xl p-8 hover:-translate-y-2 transition duration-300">
+            <h3 className="text-white text-2xl font-semibold mb-4">
+              Front-End
+            </h3>
+
+            <p className="text-gray-800">
+              HTML, CSS, Tailwind CSS, React, Next.js
+            </p>
+          </div>
+
+          <div className=" shadow-red-700 shadow-md bg-red-600 rounded-3xl p-8 hover:-translate-y-2 transition duration-300">
+            <h3 className="text-white text-2xl font-semibold mb-4">
+              Creative Editing
+            </h3>
+
+            <p className="text-gray-800">
+              Video editing, Cinematic Editing,
+              Visual storytelling.
+            </p>
+          </div>
+
+          <div className=" shadow-blue-700 shadow-md bg-blue-500 rounded-3xl p-8 hover:-translate-y-2 transition duration-300">
+            <h3 className="text-white text-2xl font-semibold mb-4">
+              Photography
+            </h3>
+
+            <p className="text-gray-800">
+              Menyukai fotografi aesthetic,
+              Street photography, dan Concept Photography.
+            </p>
+          </div>
+
+        </div>
+      </section>
+
+
+      <footer className="border-t border-white/10 py-8 text-center text-gray-500">
+
+        <div className="flex justify-center gap-6 mb-4 text-2xl">
+
+          <a
+            href="https://github.com/ZhehanWira"
+            target="_blank"
+            className="hover:text-black transition hover:scale-110"
+          >
+            <FaGithub />
+          </a>
+
+          <a
+            href="https://instagram.com/wirwiraa_"
+            target="_blank"
+            className="hover:text-pink-400 transition hover:scale-110"
+          >
+            <FaInstagram />
+          </a>
+
+          <a
+            href="mailto:zhehan_wirasena_33rpl@student.smktelkom-mlg.sch.id"
+            className="hover:text-blue-400 transition hover:scale-110"
+          >
+            <MdEmail />
+          </a>
+
+        </div>
+
+        <p>
+          © 2026 Wira.
+        </p>
+
+      </footer>
+
+    </main>
   );
 }

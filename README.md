@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ✨ Personal Profile Website
 
-## Getting Started
+Website profile pribadi modern yang dibuat menggunakan **Next.js**, **TypeScript**, dan **Tailwind CSS** sebagai tugas remidi semester genap.
 
-First, run the development server:
+Website ini dibuat dengan konsep clean modern portfolio , smooth scrolling, responsive layout, serta custom background design.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+===================================
+## NOTICE!!
+Navigasi navbar bekerja dengan sistem scroll menuju section tertentu menggunakan anchor link (`#about`, `#skills`, dll), bukan berpindah ke halaman terpisah.
+===================================
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+# 🚀 Preview
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Hero/Profile Section, dan Navbar
+![Hero/Profile Section, dan Navbar Screenshot](./public/asset/ProfileNavbarSection.png)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## About Me  ection
+![About Section Screenshot](./public/asset/AboutMeSection.png)
 
-## Learn More
+## My Skills & Footer 
+![My Skills & Footer Screenshot](./public/asset/Myskills&FooterSection.png)
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# 🛠 Built With
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- React Icons
 
-## Deploy on Vercel
+Seluruh isi website berada dalam **1 halaman utama (`page.tsx`)** dan dibagi menjadi beberapa section seperti:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Home / Hero
+- About
+- Skills
+- Contact
+- Footer
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
